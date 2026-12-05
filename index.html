@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day-P.A: Family Organiser App with Voice | Chores, Calendar, Meals</title>
+<meta name="description" content="Day-P.A is the family organiser you can talk to. Shared family calendar, chores, birthdays, shopping lists, meal plan and wish lists in one app. Made in Ireland.">
+<link rel="canonical" href="https://daypa.ie/">
+<link rel="icon" href="/favicon.png">
+<meta property="og:title" content="Day-P.A: the family organiser you can talk to">
+<meta property="og:description" content="Chores, calendar, birthdays, lists and meals for the whole family, with a voice helper. Made in Ireland.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://daypa.ie/">
+<meta property="og:image" content="https://daypa.ie/img/home.jpg">
+<meta name="theme-color" content="#6D28D9">
+<style>
+  :root { --bg:#F7F5FC; --card:#FFFFFF; --ink:#31204D; --muted:#5B4C70; --accent:#6D28D9; --line:#EEE9F7; --soft:#EDE7FB; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#17121F; --card:#221A30; --ink:#F3EEFB; --muted:#C2B6D6; --accent:#B794F6; --line:#33284A; --soft:#2B2040; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  a { color:var(--accent); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  nav { display:flex; align-items:center; justify-content:space-between; padding:18px 0; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:20px; color:var(--ink); text-decoration:none; }
+  .brand img { width:36px; height:36px; border-radius:9px; }
+  nav .links a { margin-left:18px; text-decoration:none; font-weight:600; font-size:15px; }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center; padding:28px 0 48px; }
+  h1 { font-size:46px; line-height:1.1; margin:0 0 14px; }
+  .lead { font-size:20px; color:var(--muted); margin:0 0 24px; }
+  .btns { display:flex; flex-wrap:wrap; gap:12px; }
+  .btn { display:inline-block; padding:14px 22px; border-radius:14px; font-weight:800; text-decoration:none; }
+  .btn.main { background:var(--accent); color:#fff; }
+  .btn.soon { background:var(--soft); color:var(--muted); }
+  .small { font-size:14px; color:var(--muted); margin-top:12px; }
+  .shots { display:flex; gap:14px; justify-content:center; }
+  .shots img { width:44%; border-radius:22px; border:1px solid var(--line); box-shadow:0 10px 30px rgba(49,32,77,.18); }
+  .shots img:nth-child(2) { margin-top:36px; }
+  section { padding:36px 0; }
+  h2 { font-size:30px; margin:0 0 18px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+  .card h3 { margin:0 0 6px; font-size:19px; }
+  .card p { margin:0; color:var(--muted); font-size:16px; }
+  .say { background:var(--soft); border-radius:18px; padding:22px 24px; }
+  .say q { display:block; font-size:19px; margin:6px 0; font-weight:600; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin:10px 0; }
+  summary { font-weight:700; cursor:pointer; }
+  details p { color:var(--muted); margin:10px 0 0; }
+  footer { border-top:1px solid var(--line); padding:26px 0 48px; color:var(--muted); font-size:15px; }
+  @media (max-width:780px) { .hero { grid-template-columns:1fr; } h1 { font-size:36px; } .grid { grid-template-columns:1fr; } nav .links a:not(:last-child) { display:none; } }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Day-P.A","alternateName":"DayPA","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","description":"Family organiser with a shared calendar, chores, birthdays, shopping lists, meal plan, notes and a voice helper.","url":"https://daypa.ie/","installUrl":"https://apps.apple.com/app/id6840428524","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Person","name":"Zelodia Velani Weenink"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is Day-P.A free?","acceptedAnswer":{"@type":"Answer","text":"You can start free. Day-P.A Plus adds extra features and is a subscription for the household on iPhone."}},
+{"@type":"Question","name":"Can my children use it without an email address?","acceptedAnswer":{"@type":"Answer","text":"Yes. Children and teens join with a one-time code from a parent, so they need no email address and no password."}},
+{"@type":"Question","name":"Is my family's information private?","acceptedAnswer":{"@type":"Answer","text":"Each family's information is kept separate. There are no adverts and no tracking, and we never sell your data. A parent can delete the whole account from inside the app."}},
+{"@type":"Question","name":"Is there an Android version?","acceptedAnswer":{"@type":"Answer","text":"Android is in testing on Google Play and is coming soon."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="/"><img src="/img/icon.png" alt="Day-P.A app icon" width="36" height="36">Day-P.A</a>
+    <div class="links"><a href="#features">Features</a><a href="#faq">Questions</a><a href="/privacy/">Privacy</a></div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>The family organiser you can talk to</h1>
+      <p class="lead">Chores, calendar, birthdays, lists and meals for the whole family in one app. Just say what you need and it is done.</p>
+      <div class="btns">
+        <a class="btn main" href="https://apps.apple.com/app/id6840428524">Download on the App Store</a>
+        <span class="btn soon">Google Play: coming soon</span>
+      </div>
+      <p class="small">Free to start. No adverts. No tracking. Made in Ireland.</p>
+    </div>
+    <div class="shots" aria-label="Day-P.A app screenshots">
+      <img src="/img/home.jpg" alt="Day-P.A home screen with the voice helper" width="430" loading="eager">
+      <img src="/img/chores.jpg" alt="Day-P.A family chores screen" width="430" loading="lazy">
+    </div>
+  </header>
+
+  <section class="say">
+    <h2>Just say it</h2>
+    <q>Dentist for Emma next Tuesday at 4pm</q>
+    <q>Add milk and eggs to the shopping list</q>
+    <q>Gran's birthday is on 19 December</q>
+    <p style="color:var(--muted);margin:12px 0 0">You check it, tap to confirm, and it is added. Nothing happens until you say so.</p>
+  </section>
+
+  <section id="features">
+    <h2>Everything for family life, connected</h2>
+    <div class="grid">
+      <div class="card"><h3>Shared family calendar</h3><p>One calendar for everyone, events for chosen people, repeats and reminders. See your phone's events too.</p></div>
+      <div class="card"><h3>Chores that get done</h3><p>Give chores to anyone, set a time, repeat them, tick them off. Everyone gets a reminder.</p></div>
+      <div class="card"><h3>Birthdays</h3><p>Add each birthday once and it comes back every year, with reminders and a "turns 9" countdown.</p></div>
+      <div class="card"><h3>Shopping and lists</h3><p>A shopping list and your own lists, added by typing or by voice.</p></div>
+      <div class="card"><h3>Meal plan</h3><p>Plan the week's meals and keep your favourites, with ingredients ready for the shopping list.</p></div>
+      <div class="card"><h3>Notes and wish lists</h3><p>Private notes with reminders. Children keep their own wish list, and parents can mark things as bought without the child seeing.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Made for parents, teens and children</h2>
+    <div class="grid">
+      <div class="card"><h3>No email for kids</h3><p>Children and teens join with a one-time code from a parent. No email address, no password.</p></div>
+      <div class="card"><h3>Parents decide</h3><p>Teens can manage their own chores and events. Adults are told when a teenager makes a change.</p></div>
+      <div class="card"><h3>Private by design</h3><p>Each family's information is kept separate. A parent can delete the account at any time.</p></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Questions</h2>
+    <details><summary>Is Day-P.A free?</summary><p>You can start free. Day-P.A Plus adds extra features and is a subscription for the household on iPhone.</p></details>
+    <details><summary>Can my children use it without an email address?</summary><p>Yes. Children and teens join with a one-time code from a parent.</p></details>
+    <details><summary>Is my family's information private?</summary><p>Yes. No adverts, no tracking, and we never sell your data. Read the <a href="/privacy/">privacy policy</a>.</p></details>
+    <details><summary>Is there an Android version?</summary><p>Android is in testing on Google Play and is coming soon.</p></details>
+  </section>
+</div>
+<footer><div class="wrap">Day-P.A &middot; Made in Ireland &middot; <a href="/privacy/">Privacy policy</a> &middot; <a href="mailto:hello@daypa.ie">Contact</a><br>&copy; 2026 Zelodia Velani Weenink</div></footer>
+</body>
+</html>
