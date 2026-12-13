@@ -44,9 +44,51 @@
 </div>
 <script>
 (function () {
+  var APP_STORE = 'https://apps.apple.com/app/id6840428524';
+  var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.daypa.daypa';
+  var ua = navigator.userAgent || '';
+  var isAndroid = /android/i.test(ua);
+  var isApple = /iphone|ipad|ipod|macintosh/i.test(ua);
+
+  // The right store for this phone. On a computer, show both.
+  var store = document.getElementById('store');
+  if (isAndroid) {
+    store.href = PLAY_STORE;
+    store.textContent = 'Get Day-P.A on Google Play';
+  } else if (isApple) {
+    store.href = APP_STORE;
+    store.textContent = 'Get Day-P.A on the App Store';
+  } else {
+    store.href = APP_STORE;
+    store.textContent = 'Get Day-P.A on the App Store';
+    var play = document.createElement('a');
+    play.className = 'btn soft';
+    play.href = PLAY_STORE;
+    play.textContent = 'Get Day-P.A on Google Play';
+    store.parentNode.insertBefore(play, store.nextSibling);
+  }
+
+  // The invite code from the link (?code=ABCDE12345), shown as ABCDE-12345.
   var raw = (new URLSearchParams(location.search).get('code') || '').toUpperCase();
   var letters = raw.replace(/[^A-Z0-9]/g, '').slice(0, 10);
   var code = letters.length === 10 ? letters.slice(0, 5) + '-' + letters.slice(5) : '';
-  if (code) {
-    document.getElementById('code').textContent = code;
-    document.getElementById('codeBox'
+  if (!code) return;
+
+  document.getElementById('code').textContent = code;
+  document.getElementById('codeBox').style.display = 'block';
+  document.getElementById('open').href = 'daypa://join?code=' + encodeURIComponent(code);
+
+  var copy = document.getElementById('copy');
+  copy.style.display = 'block';
+  copy.addEventListener('click', function () {
+    function done() { copy.textContent = 'Copied: ' + code; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(done, function () { window.prompt('Copy your code:', code); });
+    } else {
+      window.prompt('Copy your code:', code);
+    }
+  });
+})();
+</script>
+</body>
+</html>
